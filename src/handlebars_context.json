@@ -3,19 +3,32 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
-      "commitHash": "0bd2ff1e5dfd",
+      "commitShortHash": "0bd2ff1e",
+      "commitFullHash": "0bd2ff1e5dfdd606feee5551ac1f4bae4344d488",
       "commitMsg": "Merge branch 'fix/69-web-cannot-close-tab-if-not-owning-that-tab' into 'dev'",
-      "commitDate": "Saturday, November 28, 2026",
+      "commitDate": "Sat, 28 Nov 2026 15:59:30 +0100",
+      "commitTimestamp": 1795877970,
       "branchName": "dev",
       "sprint": "3",
       "latest": true
     },
     {
-      "commitHash": "61f9a8cd69ee",
-      "commitMsg": "Merge branch 'fix/config-file-on-web' into 'dev'",
-      "commitDate": "Saturday, November 28, 2026",
-      "branchName": "dev",
-      "sprint": "3"
+      "commitShortHash": "34fe1966",
+      "commitFullHash": "34fe1966266fca4840cfb24fb4308a21b85329b6",
+      "commitMsg": "Merge branch 'chore/gitlab-ci-nix-full-logs' into 'dev'",
+      "commitDate": "Fri, 27 Nov 2026 04:20:23 +0100",
+      "commitTimestamp": 1795749623,
+      "branchName": "feat/sphynx_engine/main",
+      "sprint": "2"
+    },
+    {
+      "commitShortHash": "01d3e9a5",
+      "commitFullHash": "01d3e9a5b699972abcb5b51ea26b8a8ecc1fff94",
+      "commitMsg": "Merge branch 'dev' into 'main'",
+      "commitDate": "Fri, 20 Nov 2026 09:22:46 +0100",
+      "commitTimestamp": 1795162966,
+      "branchName": "main",
+      "sprint": "2"
     }
   ]
 }

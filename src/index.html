@@ -135,10 +135,10 @@
       <div class="container">
         <div style="width: 100%; display: flex; justify-content: center">
           <a
-            href="previews/{{previews.[0].commitHash}}/index.html"
+            href="previews/{{previews.[0].commitShortHash}}/index.html"
             class="run-latest-btn"
           >
-            Run latest preview ({{previews.[0].commitHash}})
+            Run latest preview ({{previews.[0].commitShortHash}})
           </a>
         </div>
         <br />
@@ -147,8 +147,8 @@
         <ul>
           {{#each previews}}
           <li>
-            <a href="previews/{{this.commitHash}}/index.html"
-              >run {{this.commitHash}}</a
+            <a href="previews/{{this.commitShortHash}}/index.html"
+              >run {{this.commitShortHash}}</a
             >
             {{#if this.latest}}(latest){{/if}}<br />
             message:
@@ -173,9 +173,9 @@
             <br />
             gitlab link:
             <a
-              href="{{../sopraProjectRepoUrl}}/-/commit/{{this.commitHash}}"
+              href="{{../sopraProjectRepoUrl}}/-/commit/{{this.commitFullHash}}"
               target="_blank"
-              >{{this.commitHash}}</a
+              >{{this.commitFullHash}}</a
             >
           </li>
           {{/each}}

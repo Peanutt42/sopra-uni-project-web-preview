@@ -4,19 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>SphynxEngine</title>
+    
+<script type="module">
+import init, * as bindings from './sphynx_engine_web-abec82bdbb07b3f1.js';
+const wasm = await init({ module_or_path: './sphynx_engine_web-abec82bdbb07b3f1_bg.wasm' });
 
-    <script type="module">
-      import init, * as bindings from "./sphynx_engine_web-79e6b3004725aada.js";
-      const wasm = await init({
-        module_or_path: "./sphynx_engine_web-79e6b3004725aada_bg.wasm",
-      });
 
-      window.wasmBindings = bindings;
+window.wasmBindings = bindings;
 
-      dispatchEvent(
-        new CustomEvent("TrunkApplicationStarted", { detail: { wasm } }),
-      );
-    </script>
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
     <style>
       html,
       body {
@@ -70,21 +69,7 @@
         }
       }
     </style>
-    <link
-      rel="modulepreload"
-      href="/sphynx_engine_web-79e6b3004725aada.js"
-      crossorigin="anonymous"
-      integrity="sha384-hkChMfcKvLiKjG4OG7uu01ZWLlZ5XYuZjwsky9Nw3O82IwhyeXAWrfI5YVNfLFsz"
-    />
-    <link
-      rel="preload"
-      href="/sphynx_engine_web-79e6b3004725aada_bg.wasm"
-      crossorigin="anonymous"
-      integrity="sha384-wHowOQZuW7sXv1Af1ETD5LdPGqGR3TqIceL0drXsYFZb3LU1EHvlnDlcFmiNAMtN"
-      as="fetch"
-      type="application/wasm"
-    />
-  </head>
+  <link rel="modulepreload" href="./sphynx_engine_web-abec82bdbb07b3f1.js" crossorigin="anonymous" integrity="sha384-z4d2cH7eK6lyw5BuiMUCfdtBaoKGgi1PlFMLZgpd2/ZNBgQ0ETJGsxT9ecjRb6PV"><link rel="preload" href="./sphynx_engine_web-abec82bdbb07b3f1_bg.wasm" crossorigin="anonymous" integrity="sha384-cmhAN+5HBEyJ7zwkpSmPMAVbGmiEH2Y0CioXm4dwbV33PKTajbs0OsjJ30D/kuA1" as="fetch" type="application/wasm"></head>
   <body>
     <div id="loading">
       <div class="spinner"></div>

@@ -6,14 +6,7 @@ Go to <https://sopra.peternhennig.de>
 
 ## How to add new preview build?
 
-Run
-
 ```bash
-just build-web --release
+# 3 is the sprint nr.
+./add_entry.sh 3 ~/Projects/uni/sopra/
 ```
-
-in Sopra project repo and copy the `dist` dir into `./public/COMMIT_HASH/`.
-
-Then replace the `"/..."` with a `"./..."` in the `index.html`.
-
-Lastly, add entry in `./previews.json`.
