@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SphynxEngine</title>
+
+    <script type="module">
+      import init, * as bindings from "./sphynx_engine_web-79e6b3004725aada.js";
+      const wasm = await init({
+        module_or_path: "./sphynx_engine_web-79e6b3004725aada_bg.wasm",
+      });
+
+      window.wasmBindings = bindings;
+
+      dispatchEvent(
+        new CustomEvent("TrunkApplicationStarted", { detail: { wasm } }),
+      );
+    </script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #000;
+        color: #eee;
+        font-family: system-ui, sans-serif;
+      }
+
+      canvas {
+        display: block;
+        width: 100vw !important;
+        height: 100vh !important;
+        outline: none;
+      }
+
+      #loading {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        background: #111111;
+        color: #ffffff;
+        font-family: sans-serif;
+        z-index: 1000;
+        pointer-events: none;
+      }
+
+      #loading[hidden] {
+        display: none;
+      }
+
+      .spinner {
+        width: 48px;
+        height: 48px;
+        border: 4px solid rgba(255, 255, 255, 0.2);
+        border-top-color: #ffffff;
+        border-radius: 50%;
+        animation: spin 0.9s linear infinite;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+    <link
+      rel="modulepreload"
+      href="/sphynx_engine_web-79e6b3004725aada.js"
+      crossorigin="anonymous"
+      integrity="sha384-hkChMfcKvLiKjG4OG7uu01ZWLlZ5XYuZjwsky9Nw3O82IwhyeXAWrfI5YVNfLFsz"
+    />
+    <link
+      rel="preload"
+      href="/sphynx_engine_web-79e6b3004725aada_bg.wasm"
+      crossorigin="anonymous"
+      integrity="sha384-wHowOQZuW7sXv1Af1ETD5LdPGqGR3TqIceL0drXsYFZb3LU1EHvlnDlcFmiNAMtN"
+      as="fetch"
+      type="application/wasm"
+    />
+  </head>
+  <body>
+    <div id="loading">
+      <div class="spinner"></div>
+      Loading SphynxEngine (WASM)...
+    </div>
+  </body>
+</html>

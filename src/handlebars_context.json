@@ -1,0 +1,21 @@
+{
+  "thisRepoUrl": "https://github.com/Peanutt42/sopra-uni-project-web-preview",
+  "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
+  "previews": [
+    {
+      "commitHash": "0bd2ff1e5dfd",
+      "commitMsg": "Merge branch 'fix/69-web-cannot-close-tab-if-not-owning-that-tab' into 'dev'",
+      "commitDate": "Saturday, November 28, 2026",
+      "branchName": "dev",
+      "sprint": "3",
+      "latest": true
+    },
+    {
+      "commitHash": "61f9a8cd69ee",
+      "commitMsg": "Merge branch 'fix/config-file-on-web' into 'dev'",
+      "commitDate": "Saturday, November 28, 2026",
+      "branchName": "dev",
+      "sprint": "3"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sopra Preview</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <style>
+      @font-face {
+        font-family: "JetBrains Mono";
+        src: url(/JetBrainsMono-Regular.woff2) format("woff2");
+        font-display: swap;
+      }
+
+      :root {
+        --bg: #050505;
+        --text: #ffffff;
+        --text-muted: #a9a9a9;
+        --text-title: #4e9caf;
+        --accent: #f2e14c;
+      }
+
+      body {
+        font-family: "JetBrains Mono", monospace;
+        background-color: var(--bg);
+        color: var(--text);
+        font-size: 1.15rem;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      li {
+        margin: 15px 0;
+      }
+
+      .ship-img {
+        max-width: 100%;
+        max-height: 100%;
+        width: 120px;
+        height: 120px;
+        display: block;
+      }
+
+      .title {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 32px;
+      }
+      .title-header {
+        margin-top: 0;
+        color: var(--text-title);
+        font-size: clamp(1.4rem, 4vw, 2rem);
+        line-height: 1.25;
+      }
+
+      .text-muted {
+        color: var(--text-muted);
+      }
+
+      .container {
+        max-width: fit-content;
+        margin: 0 auto;
+        padding: 1.5rem;
+      }
+
+      .run-latest-btn {
+        display: block;
+        text-align: center;
+        background: yellow;
+        color: var(--bg);
+        width: fit-content;
+        padding: 5px 10px;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      @media (max-width: 640px) {
+        .title {
+          flex-direction: column;
+          gap: 16px;
+        }
+
+        .ship-img {
+          width: 128px;
+          height: 128px;
+          margin: auto;
+        }
+
+        .container {
+          padding: 1rem;
+        }
+
+        .container .container {
+          padding: 0;
+        }
+
+        .run-latest-btn {
+          box-sizing: border-box;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="title">
+        <img src="schiff.png" class="ship-img" />
+        <div>
+          <h1 class="title-header">Sopra - Ship Happens Web Preview</h1>
+
+          <a href="{{sopraProjectRepoUrl}}" class="text-muted" target="_blank">
+            Gitlab Sopra project repo link
+          </a>
+          <br />
+          <a href="{{thisRepoUrl}}" class="text-muted" target="_blank">
+            Github repo link of this preview site
+          </a>
+        </div>
+      </div>
+
+      <br />
+
+      <div class="container">
+        <div style="width: 100%; display: flex; justify-content: center">
+          <a
+            href="previews/{{previews.[0].commitHash}}/index.html"
+            class="run-latest-btn"
+          >
+            Run latest preview ({{previews.[0].commitHash}})
+          </a>
+        </div>
+        <br />
+
+        <h3>Previews:</h3>
+        <ul>
+          {{#each previews}}
+          <li>
+            <a href="previews/{{this.commitHash}}/index.html"
+              >run {{this.commitHash}}</a
+            >
+            {{#if this.latest}}(latest){{/if}}<br />
+            message:
+            <span class="text-muted">{{this.commitMsg}}</span>
+            <br />
+            date: <span class="text-muted">{{this.commitDate}}</span>
+            <br />
+            branch:
+            <a
+              href="{{../sopraProjectRepoUrl}}/-/tree/{{this.branchName}}"
+              target="_blank"
+            >
+              {{this.branchName}}</a
+            >
+            <br />
+            sprint:
+            <a
+              href="{{../sopraProjectRepoUrl}}/-/milestones/{{this.sprint}}"
+              target="_blank"
+              >{{this.sprint}}</a
+            >
+            <br />
+            gitlab link:
+            <a
+              href="{{../sopraProjectRepoUrl}}/-/commit/{{this.commitHash}}"
+              target="_blank"
+              >{{this.commitHash}}</a
+            >
+          </li>
+          {{/each}}
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
