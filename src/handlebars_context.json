@@ -3,14 +3,59 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "ad0edd1c",
+      "commitFullHash": "ad0edd1c46b949ed1e26637e92c441ea3a50defa",
+      "commitMsg": "Merge branch 'feat/sphynx_engine/renderer-refactor' into 'dev'",
+      "commitDate": "Mon, 30 Nov 2026 00:07:20 +0100",
+      "commitTimestamp": 1795993640,
+      "branchName": "dev",
+      "sprint": "3",
+      "latest": true
+    },
+    {
+      "commitShortHash": "e1d268e3",
+      "commitFullHash": "e1d268e350beee40d088f6dea6e378936b432a44",
+      "commitMsg": "fix: water shader time uniform buffer layout must be multiples of 16 bytes",
+      "commitDate": "Sun, 29 Nov 2026 23:51:35 +0100",
+      "commitTimestamp": 1795992695,
+      "branchName": "feat/sphynx_engine/renderer-refactor",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "d9086aa5",
+      "commitFullHash": "d9086aa5b3ba0f26bef52d14b76eb326efd79aec",
+      "commitMsg": "Merge branch 'feat/sphynx_engine/renderer-refactor' into 'dev'",
+      "commitDate": "Sun, 29 Nov 2026 23:32:35 +0100",
+      "commitTimestamp": 1795991555,
+      "branchName": "dev",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "d574ce56",
+      "commitFullHash": "d574ce56d877502e85fc57a4d000ae963d6c37bb",
+      "commitMsg": "feat: added shader reflection for vertex input locations and layout",
+      "commitDate": "Sun, 29 Nov 2026 22:28:30 +0100",
+      "commitTimestamp": 1795987710,
+      "branchName": "feat/sphynx_engine/renderer-refactor",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "079cac34",
+      "commitFullHash": "079cac345019f22c8bd41d46c3b1f5cae3f04a5f",
+      "commitMsg": "feat: refactored gpu asset creation and rendering",
+      "commitDate": "Sun, 29 Nov 2026 07:09:36 +0100",
+      "commitTimestamp": 1795932576,
+      "branchName": "feat/sphynx_engine/renderer-refactor",
+      "sprint": "3"
+    },
+    {
       "commitShortHash": "0bd2ff1e",
       "commitFullHash": "0bd2ff1e5dfdd606feee5551ac1f4bae4344d488",
       "commitMsg": "Merge branch 'fix/69-web-cannot-close-tab-if-not-owning-that-tab' into 'dev'",
       "commitDate": "Sat, 28 Nov 2026 15:59:30 +0100",
       "commitTimestamp": 1795877970,
       "branchName": "dev",
-      "sprint": "3",
-      "latest": true
+      "sprint": "3"
     },
     {
       "commitShortHash": "34fe1966",
