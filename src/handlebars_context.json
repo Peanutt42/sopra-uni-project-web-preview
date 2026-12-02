@@ -3,14 +3,41 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "d271e214",
+      "commitFullHash": "d271e214c19a197c43d14ba89376553f82f27f21",
+      "commitMsg": "Merge branch 'feat/attack-phase' into 'dev'",
+      "commitDate": "Wed, 2 Dec 2026 09:46:26 +0100",
+      "commitTimestamp": 1796201186,
+      "branchName": "dev",
+      "sprint": "3",
+      "latest": true
+    },
+    {
+      "commitShortHash": "b658c7c9",
+      "commitFullHash": "b658c7c99ed0748503a5424dcc8d6b80b43635b9",
+      "commitMsg": "refactor: ship redundantly storing owner",
+      "commitDate": "Tue, 1 Dec 2026 10:54:14 +0100",
+      "commitTimestamp": 1796118854,
+      "branchName": "feat/attack-phase",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "431da143",
+      "commitFullHash": "431da1430eca09d50c04337b0d86f51339eedf1b",
+      "commitMsg": "feat: implemented attack phase + dummy ai strategy (Refs: #26, #33, #28, #27)",
+      "commitDate": "Tue, 1 Dec 2026 03:07:22 +0100",
+      "commitTimestamp": 1796090842,
+      "branchName": "feat/attack-phase",
+      "sprint": "3"
+    },
+    {
       "commitShortHash": "ad0edd1c",
       "commitFullHash": "ad0edd1c46b949ed1e26637e92c441ea3a50defa",
       "commitMsg": "Merge branch 'feat/sphynx_engine/renderer-refactor' into 'dev'",
       "commitDate": "Mon, 30 Nov 2026 00:07:20 +0100",
       "commitTimestamp": 1795993640,
       "branchName": "dev",
-      "sprint": "3",
-      "latest": true
+      "sprint": "3"
     },
     {
       "commitShortHash": "e1d268e3",
