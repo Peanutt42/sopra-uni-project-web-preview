@@ -3,14 +3,41 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "496331c8",
+      "commitFullHash": "496331c81ee69025a43b51a2c63c050276016ff8",
+      "commitMsg": "feat: implemented much more complicated ai enemy (Ref #31, #32, #34)",
+      "commitDate": "Thu, 3 Dec 2026 11:20:35 +0100",
+      "commitTimestamp": 1796293235,
+      "branchName": "feat/ai-enemy",
+      "sprint": "3",
+      "latest": true
+    },
+    {
+      "commitShortHash": "68810996",
+      "commitFullHash": "68810996b11fc5cd732bc00867faa16f25d36cec",
+      "commitMsg": "Merge branch 'fix/codebook' into 'dev'",
+      "commitDate": "Wed, 2 Dec 2026 11:00:49 +0100",
+      "commitTimestamp": 1796205649,
+      "branchName": "dev",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "c1bd04e2",
+      "commitFullHash": "c1bd04e219bedcf243dc3fd47ba2a2f85a132775",
+      "commitMsg": "fix: codebook scans rust files again",
+      "commitDate": "Wed, 2 Dec 2026 10:32:05 +0100",
+      "commitTimestamp": 1796203925,
+      "branchName": "fix/codebook",
+      "sprint": "3"
+    },
+    {
       "commitShortHash": "d271e214",
       "commitFullHash": "d271e214c19a197c43d14ba89376553f82f27f21",
       "commitMsg": "Merge branch 'feat/attack-phase' into 'dev'",
       "commitDate": "Wed, 2 Dec 2026 09:46:26 +0100",
       "commitTimestamp": 1796201186,
       "branchName": "dev",
-      "sprint": "3",
-      "latest": true
+      "sprint": "3"
     },
     {
       "commitShortHash": "b658c7c9",
