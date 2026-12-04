@@ -3,14 +3,86 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "4329857b",
+      "commitFullHash": "4329857bf5a33c82981d0b2b2ea03c3f86ed83af",
+      "commitMsg": "Merge branch 'feat/check-atleast-one-possible-placement' into 'dev'",
+      "commitDate": "Fri, 4 Dec 2026 17:30:53 +0100",
+      "commitTimestamp": 1796401853,
+      "branchName": "dev",
+      "sprint": "3",
+      "latest": true
+    },
+    {
+      "commitShortHash": "5eaddc17",
+      "commitFullHash": "5eaddc17525b73f8b69739fb76a6f159a5cfa074",
+      "commitMsg": "feat: added validation check: at least one valid placement must be found Ref #35",
+      "commitDate": "Fri, 4 Dec 2026 17:13:28 +0100",
+      "commitTimestamp": 1796400808,
+      "branchName": "feat/check-atleast-one-possible-placement",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "7366ae5c",
+      "commitFullHash": "7366ae5c2ff2f3940b859a52b5b89f18e54fa291",
+      "commitMsg": "feat: added placeholder remaining ships overview ui (Ref: #24)",
+      "commitDate": "Fri, 4 Dec 2026 15:36:44 +0100",
+      "commitTimestamp": 1796395004,
+      "branchName": "feat/24-show-the-remaining-ships-of-both-parties-during-the-attack-phase",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "14d81af5",
+      "commitFullHash": "14d81af5e1fb58c57a10b2771907ef3d3b5b84ed",
+      "commitMsg": "feat: which player starts the first round is now random (Ref: #30)",
+      "commitDate": "Fri, 4 Dec 2026 14:50:11 +0100",
+      "commitTimestamp": 1796392211,
+      "branchName": "feat/30-determine-the-starting-party-at-random-and-keep-the-round-order",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "05b3b586",
+      "commitFullHash": "05b3b586279392848e1529be30c85973d5625c37",
+      "commitMsg": "Merge branch 'feat/tests' into 'dev'",
+      "commitDate": "Thu, 3 Dec 2026 16:12:17 +0100",
+      "commitTimestamp": 1796310737,
+      "branchName": "dev",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "2fe6b6ba",
+      "commitFullHash": "2fe6b6baf9d959686170eb8834d22368a5009102",
+      "commitMsg": "chore: added small hint how to run tests standalone",
+      "commitDate": "Thu, 3 Dec 2026 15:58:17 +0100",
+      "commitTimestamp": 1796309897,
+      "branchName": "feat/tests",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "9328d4ad",
+      "commitFullHash": "9328d4adf716cb19f96d34dc8c40f02b0432e5b5",
+      "commitMsg": "feat: added tests for Blatt 4 (Ref #35)",
+      "commitDate": "Thu, 3 Dec 2026 15:46:00 +0100",
+      "commitTimestamp": 1796309160,
+      "branchName": "feat/tests",
+      "sprint": "3"
+    },
+    {
+      "commitShortHash": "793512d4",
+      "commitFullHash": "793512d44021fe97a1d14a2f666e82dca2e7c98e",
+      "commitMsg": "Merge branch 'feat/ai-enemy' into 'dev'",
+      "commitDate": "Thu, 3 Dec 2026 12:10:04 +0100",
+      "commitTimestamp": 1796296204,
+      "branchName": "dev",
+      "sprint": "3"
+    },
+    {
       "commitShortHash": "496331c8",
       "commitFullHash": "496331c81ee69025a43b51a2c63c050276016ff8",
       "commitMsg": "feat: implemented much more complicated ai enemy (Ref #31, #32, #34)",
       "commitDate": "Thu, 3 Dec 2026 11:20:35 +0100",
       "commitTimestamp": 1796293235,
       "branchName": "feat/ai-enemy",
-      "sprint": "3",
-      "latest": true
+      "sprint": "3"
     },
     {
       "commitShortHash": "68810996",
