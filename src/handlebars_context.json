@@ -3,14 +3,41 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "71d31cdc",
+      "commitFullHash": "71d31cdcfa3616ae1381f78fdfeeab765376f9b6",
+      "commitMsg": "feat: added desktop entry to nix package with sopra icon",
+      "commitDate": "Sat, 5 Dec 2026 04:04:38 +0100",
+      "commitTimestamp": 1796439878,
+      "branchName": "feat/desktop-entry",
+      "sprint": "4",
+      "latest": true
+    },
+    {
+      "commitShortHash": "a962ecc5",
+      "commitFullHash": "a962ecc5feb12a21062998026117da3b11f620b0",
+      "commitMsg": "chore: updated all cargo and nix flake dependencies",
+      "commitDate": "Sat, 5 Dec 2026 04:03:27 +0100",
+      "commitTimestamp": 1796439807,
+      "branchName": "chore/update-deps",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "a3d4d633",
+      "commitFullHash": "a3d4d6334b162cfa7636e512a01028c47da885cd",
+      "commitMsg": "fix(web): touch drag release wrong cursor pos + wrong window size: 100vh -> 100%",
+      "commitDate": "Sat, 5 Dec 2026 01:22:19 +0100",
+      "commitTimestamp": 1796430139,
+      "branchName": "fix/web-dpi-screen-scaling",
+      "sprint": "4"
+    },
+    {
       "commitShortHash": "4329857b",
       "commitFullHash": "4329857bf5a33c82981d0b2b2ea03c3f86ed83af",
       "commitMsg": "Merge branch 'feat/check-atleast-one-possible-placement' into 'dev'",
       "commitDate": "Fri, 4 Dec 2026 17:30:53 +0100",
       "commitTimestamp": 1796401853,
       "branchName": "dev",
-      "sprint": "3",
-      "latest": true
+      "sprint": "3"
     },
     {
       "commitShortHash": "5eaddc17",
