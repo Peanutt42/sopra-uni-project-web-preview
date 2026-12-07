@@ -3,14 +3,95 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "43a963bc",
+      "commitFullHash": "43a963bcf12233e3392d1d8e3f97b535aaed89dc",
+      "commitMsg": "feat: added background audio (thunder storm at sea) using rodio",
+      "commitDate": "Mon, 7 Dec 2026 03:17:20 +0100",
+      "commitTimestamp": 1796609840,
+      "branchName": "feat/background-audio",
+      "sprint": "4",
+      "latest": true
+    },
+    {
+      "commitShortHash": "99c928a1",
+      "commitFullHash": "99c928a18e95736e9d0d7cb4a6d46b4e50a6cfff",
+      "commitMsg": "feat: added new font",
+      "commitDate": "Sun, 6 Dec 2026 18:44:03 +0100",
+      "commitTimestamp": 1796579043,
+      "branchName": "feat/fonts",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "a60d03ec",
+      "commitFullHash": "a60d03eca058d2b5efc056863151516ec2ef35fa",
+      "commitMsg": "feat: switched model format from .obj -> .glb",
+      "commitDate": "Sat, 5 Dec 2026 22:42:46 +0100",
+      "commitTimestamp": 1796506966,
+      "branchName": "feat/many-small-improvements",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "479f4a61",
+      "commitFullHash": "479f4a61c80e8cad4e7ef9d721888c7dd03095df",
+      "commitMsg": "fix(web): on_exiting_callback now only called when is actively exiting",
+      "commitDate": "Sat, 5 Dec 2026 20:45:48 +0100",
+      "commitTimestamp": 1796499948,
+      "branchName": "feat/many-small-improvements",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "ec77a33c",
+      "commitFullHash": "ec77a33ccd6e1a0523205d274799f1e49c12834b",
+      "commitMsg": "feat: removed Engine.log file and refactored sphynx_logging",
+      "commitDate": "Sat, 5 Dec 2026 20:37:25 +0100",
+      "commitTimestamp": 1796499445,
+      "branchName": "feat/many-small-improvements",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "790b641c",
+      "commitFullHash": "790b641c60a39ac28868c18beaf0830c4b9299a5",
+      "commitMsg": "feat: added minification using + wasm gzip compression",
+      "commitDate": "Sat, 5 Dec 2026 20:21:26 +0100",
+      "commitTimestamp": 1796498486,
+      "branchName": "feat/many-small-improvements",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "fa0011f0",
+      "commitFullHash": "fa0011f093aacda9ca56e5b53a08d7c940e0da76",
+      "commitMsg": "fix: clippy unused dependency warning for sphynx_logging on WASM",
+      "commitDate": "Sat, 5 Dec 2026 17:03:07 +0100",
+      "commitTimestamp": 1796486587,
+      "branchName": "feat/many-small-improvements",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "88970e3d",
+      "commitFullHash": "88970e3d552e2ba12cd72d31aef488013a0684b3",
+      "commitMsg": "fix(rendering+hotreload): validation of uniform layout when hotreloading shader",
+      "commitDate": "Sat, 5 Dec 2026 16:50:14 +0100",
+      "commitTimestamp": 1796485814,
+      "branchName": "feat/many-small-improvements",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "810a3237",
+      "commitFullHash": "810a32374b888c1da0e4665e34cbf6c2036d158a",
+      "commitMsg": "feat: ai gets to know who starts first",
+      "commitDate": "Sat, 5 Dec 2026 14:53:56 +0100",
+      "commitTimestamp": 1796478836,
+      "branchName": "feat/ai-knows-who-starts",
+      "sprint": "4"
+    },
+    {
       "commitShortHash": "71d31cdc",
       "commitFullHash": "71d31cdcfa3616ae1381f78fdfeeab765376f9b6",
       "commitMsg": "feat: added desktop entry to nix package with sopra icon",
       "commitDate": "Sat, 5 Dec 2026 04:04:38 +0100",
       "commitTimestamp": 1796439878,
       "branchName": "feat/desktop-entry",
-      "sprint": "4",
-      "latest": true
+      "sprint": "4"
     },
     {
       "commitShortHash": "a962ecc5",
