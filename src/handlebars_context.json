@@ -3,14 +3,23 @@
   "sopraProjectRepoUrl": "https://gitlab.uni-ulm.de/softwaregrundprojekt/2026-2027/einzelprojekt/tutorium-phuong-anh/hennig-peter/hennig-peter",
   "previews": [
     {
+      "commitShortHash": "0cb96d07",
+      "commitFullHash": "0cb96d075cbdd1491cac7fbb6f748ea83aa1da1c",
+      "commitMsg": "feat: slowly introduce background loop music (volume 0->1 in 2 seconds)",
+      "commitDate": "Mon, 7 Dec 2026 16:33:44 +0100",
+      "commitTimestamp": 1796657624,
+      "branchName": "feat/background-audio",
+      "sprint": "4",
+      "latest": true
+    },
+    {
       "commitShortHash": "43a963bc",
       "commitFullHash": "43a963bcf12233e3392d1d8e3f97b535aaed89dc",
       "commitMsg": "feat: added background audio (thunder storm at sea) using rodio",
       "commitDate": "Mon, 7 Dec 2026 03:17:20 +0100",
       "commitTimestamp": 1796609840,
       "branchName": "feat/background-audio",
-      "sprint": "4",
-      "latest": true
+      "sprint": "4"
     },
     {
       "commitShortHash": "99c928a1",
@@ -82,6 +91,15 @@
       "commitDate": "Sat, 5 Dec 2026 14:53:56 +0100",
       "commitTimestamp": 1796478836,
       "branchName": "feat/ai-knows-who-starts",
+      "sprint": "4"
+    },
+    {
+      "commitShortHash": "c588790d",
+      "commitFullHash": "c588790db985c29b9a949cb876ec305d3e3f0480",
+      "commitMsg": "fix(audio,web): CI/CD check now excludes desktop bin sopra_ship_happens for web",
+      "commitDate": "Mon, 7 Dec 2026 12:17:27 +0100",
+      "commitTimestamp": 1796642247,
+      "branchName": "feat/background-audio",
       "sprint": "4"
     },
     {
